@@ -1,0 +1,16 @@
+name: Comprobar el manual
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  manual:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar enlaces, imágenes y texto
+        run: python3 scripts/verificar-manual.py

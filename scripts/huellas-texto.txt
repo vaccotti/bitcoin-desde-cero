@@ -1,0 +1,15 @@
+# sha256 de las palabras de cada sección, tras la limpieza y sin la actualización de Datos al día
+capitulos/00-como-usar-este-manual.md 421e8c18aeecbcf4cea3c6f06c7ce4c10265743f6c1e9a0f4a0d7ad47da16967
+capitulos/01-datos-al-dia.md db8f6848c9353ec45bc6140395b689773bf87192ab8aa4903b95adb94b09b338
+capitulos/02-capitulo-1-de-que-hablamos-cuando-hablamos-de-dinero.md c2085130424b7f8e60bc0dae71874efc54625804d736605b04985519b41f2995
+capitulos/03-capitulo-2-la-era-fiduciaria-el-dinero-por-decreto.md 15c9983153f7827cbfd7608204fa1cf7a9091d2e736c22129c207827722eebb2
+capitulos/04-capitulo-3-el-problema-que-bitcoin-resuelve.md 11ba8e03615ce03ea2c71db9fbd7dd5dd399e9ae171a1679e88cfed5ec205a45
+capitulos/05-capitulo-4-las-reglas-del-juego-21-millones-y-nada-mas.md c7dff421bbe4d4ff3b7502c1313fb7b9c6d1812b131eb62b3cd7bd5c939dabb1
+capitulos/06-capitulo-5-poseer-bitcoin-de-verdad.md ff27e497abb99876af1b80d6e60a37d53dca35688cbbdada9b981fa9db4e851a
+capitulos/07-capitulo-6-bitcoin-frente-a-sus-criticos.md a2e6e347d0aa26eddad100ba4a9dc006c4126ca74afc55b2c75b2109039f6fdf
+capitulos/08-21-preguntas-sobre-bitcoin.md 6777825084b22395e8adb0640322ae096aeabf3f2f2304acfc8adc772d3b1801
+capitulos/09-glosario.md 280b840476c0e1d91018689ad922fca48dfe6c9f59df9765a1edb51736e6b4b4
+anexos/a-test-de-entrada-y-salida.md fa828518d818875f76e47e9eb07068a9bc39e4871598bcc81585d50de14f0b49
+anexos/b-materiales-imprimibles.md bf149c9c0b2baa013e1e47fee15f9e4bccc58d32506533b737396f60cbd3c82d
+anexos/c-recursos-rapidos-con-qr.md b7fd0bc55b786982f07e64cb0b0c07c873ec68eff0ecb5e102df4c7afab04fcd
+anexos/d-hojas-para-llevar.md ed716da52a546af3a65ef76ca87e9eef7a4d45bf1c9b7c9f873bb4aff2c1945a
